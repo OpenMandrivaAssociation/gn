@@ -2,9 +2,9 @@
 
 Summary:	The GN build tool
 Name:		gn
-Version:	20250806
+Version:	20261130
 Release:	1
-License:	GPLv3+
+License:	GPL-3.0-or-later
 Group:		Development/Other
 Url:		https://chromium.googlesource.com/
 # git clone https://gn.googlesource.com/gn
@@ -31,7 +31,7 @@ python build/gen.py \
 	--use-lto \
 	--no-static-libstdc++
 
-%ninja_build -C out
+%ninja_build -C out gn gn_unittests
 
 %install
 install -c -D -m 755 out/gn %{buildroot}%{_bindir}/gn
